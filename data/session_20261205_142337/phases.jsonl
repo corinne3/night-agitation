@@ -1,0 +1,16 @@
+{"ts": 1796477048.401, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "calme", "duree_s": 300}}
+{"ts": 1796477348.748, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "calme"}}
+{"ts": 1796477358.233, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M1", "phase": "agitation_legere", "duree_s": 90}}
+{"ts": 1796477448.578, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M1", "phase": "agitation_legere"}}
+{"ts": 1796477455.339, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M2", "phase": "agitation_legere", "duree_s": 90}}
+{"ts": 1796477545.664, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M2", "phase": "agitation_legere"}}
+{"ts": 1796477552.739, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M3", "phase": "agitation_forte", "duree_s": 60}}
+{"ts": 1796477613.162, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M3", "phase": "agitation_forte"}}
+{"ts": 1796477617.32, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "lever", "duree_s": 30}}
+{"ts": 1796477647.658, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "lever"}}
+{"ts": 1796477651.712, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "debout", "duree_s": 15}}
+{"ts": 1796477667.005, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "debout"}}
+{"ts": 1796477671.464, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "calme_retour", "duree_s": 60}}
+{"ts": 1796477731.878, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "calme_retour"}}
+{"ts": 1796477742.748, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "tobie", "duree_s": 60}}
+{"ts": 1796477803.163, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "M", "phase": "tobie"}}

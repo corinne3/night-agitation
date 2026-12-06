@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.wav
+models/
+# public mm-ADL dataset: licence not specified -> download it yourself (see README)
+data/mm-adl/
+resultats_mmadl/cache*
+# hackathon file (not mine to publish) and personal configuration (ntfy topic)
+data/patients_fictifs.xlsx
+config.json
+config.json.bak
+# generated outputs
+data/*/decision_*
+data/*/evenements_*
+data/*/controle.png
+data/*_TOBIE_SEMI_REEL/
+*.mp4
+# computed on the hackathon patient file (not mine to publish)
+resultats_hendrich.csv

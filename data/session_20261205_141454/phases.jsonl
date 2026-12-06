@@ -1,0 +1,6 @@
+{"ts": 1796476525.835, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "calme", "duree_s": 30}}
+{"ts": 1796476556.148, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "calme"}}
+{"ts": 1796476559.04, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "agitation_forte", "duree_s": 30}}
+{"ts": 1796476589.436, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "agitation_forte"}}
+{"ts": 1796476592.155, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "parole_forte", "duree_s": 20}}
+{"ts": 1796476612.501, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "TEST", "phase": "parole_forte"}}

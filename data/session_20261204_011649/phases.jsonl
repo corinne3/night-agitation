@@ -1,0 +1,36 @@
+{"ts": 1796343470.788, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R1", "phase": "calme", "duree_s": 120}}
+{"ts": 1796343591.188, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R1", "phase": "calme"}}
+{"ts": 1796343591.188, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "calme", "duree_s": 60}}
+{"ts": 1796343651.514, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "calme"}}
+{"ts": 1796343651.517, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "agitation_legere", "duree_s": 60}}
+{"ts": 1796343711.843, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "agitation_legere"}}
+{"ts": 1796343711.843, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "agitation_forte", "duree_s": 60}}
+{"ts": 1796343772.173, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "agitation_forte"}}
+{"ts": 1796343772.173, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "lever", "duree_s": 30}}
+{"ts": 1796343802.562, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R2", "phase": "lever"}}
+{"ts": 1796343802.562, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "PAUSE", "phase": "pause", "duree_s": 30}}
+{"ts": 1796343833.0, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "PAUSE", "phase": "pause"}}
+{"ts": 1796343833.0, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "silence", "duree_s": 30}}
+{"ts": 1796343863.4, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "silence"}}
+{"ts": 1796343863.4, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "parole_forte", "duree_s": 30}}
+{"ts": 1796343893.797, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "parole_forte"}}
+{"ts": 1796343893.797, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "toux", "duree_s": 20}}
+{"ts": 1796343914.147, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "toux"}}
+{"ts": 1796343914.147, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:tomate", "duree_s": 12}}
+{"ts": 1796343926.452, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:tomate"}}
+{"ts": 1796343926.452, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:parapluie", "duree_s": 12}}
+{"ts": 1796343938.759, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:parapluie"}}
+{"ts": 1796343938.759, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:j'ai soif", "duree_s": 12}}
+{"ts": 1796343951.067, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:j'ai soif"}}
+{"ts": 1796343951.067, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:toilettes", "duree_s": 12}}
+{"ts": 1796343963.371, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:toilettes"}}
+{"ts": 1796343963.371, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:oui", "duree_s": 12}}
+{"ts": 1796343975.681, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:oui"}}
+{"ts": 1796343975.681, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:non", "duree_s": 12}}
+{"ts": 1796343987.992, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "mot:non"}}
+{"ts": 1796343987.992, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "phrases_sans_mot", "duree_s": 30}}
+{"ts": 1796344018.383, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "phrases_sans_mot"}}
+{"ts": 1796344018.383, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "parole_normale", "duree_s": 30}}
+{"ts": 1796344048.783, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "parole_normale"}}
+{"ts": 1796344048.783, "source": "protocole", "type": "phase", "indice": null, "evenement": "debut", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "silence_fin", "duree_s": 30}}
+{"ts": 1796344079.184, "source": "protocole", "type": "phase", "indice": null, "evenement": "fin", "niveau": null, "confiance": null, "valeurs": {"prise": "R3", "phase": "silence_fin"}}

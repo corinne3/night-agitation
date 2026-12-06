@@ -1,0 +1,7 @@
+nuit,scenario,fausses_alertes_systeme,fausses_alertes_tapis,avance_min,avance_tapis_min
+0,lever,2,4,24.6,5.0
+1,calme,0,16,,
+2,lever,0,8,24.4,5.0
+3,calme,1,12,,
+4,lever,0,11,24.8,5.0
+5,calme,0,14,,

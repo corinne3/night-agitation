@@ -1,0 +1,85 @@
+{
+  "mode": "domicile",
+  "module_clinique_v2": false,
+  "consentements": {
+    "accel": true,
+    "radar": true,
+    "micro": true,
+    "voix_proche": false
+  },
+  "periode_s": 5,
+  "phase1_s": 60,
+  "detection": {
+    "ewma_lambda": 0.3,
+    "ewma_L": 3.0,
+    "cusum_k": 0.5,
+    "cusum_h": 6.0,
+    "seuil_forte_z": 8.0,
+    "seuil_lever_cy": 0.42,
+    "epoques_pour_monter": 2,
+    "epoques_pour_descendre": 3,
+    "delai_min_entre_alertes_s": 60,
+    "seuil_personne_immobile_z": 2.0
+  },
+  "fusion": {
+    "poids": {
+      "accel": 0.5,
+      "radar": 0.5
+    },
+    "parole_db_au_dessus_reference": 20,
+    "poids_accel_si_parole": 0.25,
+    "poids_radar_si_parole": 0.5
+  },
+  "mots_cles": [
+    "tomate",
+    "parapluie",
+    "j'ai soif",
+    "toilettes",
+    "oui",
+    "non"
+  ],
+  "mots_cles_produit": [
+    "au secours",
+    "aidez-moi",
+    "à l'aide",
+    "j'ai mal",
+    "je tombe",
+    "toilettes",
+    "oui",
+    "non"
+  ],
+  "phyphox_url": "http://192.168.1.10:8080",
+  "ntfy_topic": "",
+  "domicile": {
+    "prenom": "",
+    "langue": "fr",
+    "audition": "normale",
+    "habitudes": "se lève parfois vers 3h pour les toilettes",
+    "aide_marche": "aucune",
+    "contacts": [
+      {
+        "nom": "Aidant",
+        "role": "aidant"
+      }
+    ],
+    "vertiges_au_lever": false,
+    "confusion_nocturne": false
+  },
+  "pro": {
+    "fichier_patients": "data/patients_exemple.xlsx",
+    "patient_id": "P006",
+    "contacts": [
+      {
+        "nom": "Astreinte HAD",
+        "role": "astreinte"
+      },
+      {
+        "nom": "IDE de nuit",
+        "role": "infirmiere"
+      }
+    ]
+  },
+  "micro": "sur_evenement",
+  "langue": "fr",
+  "animal_sur_le_lit": "aucun"
+}

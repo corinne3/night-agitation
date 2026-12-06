@@ -1,0 +1,7 @@
+variables retirées,nb variables,F1 macro,écart,rappel BORD_DU_LIT
+(aucune : référence),32,0.827,0.0,0.798
+variation de hauteur (dz),30,0.747,-0.081,0.588
+hauteurs (z),20,0.646,-0.181,0.745
+"vitesses (v, énergie)",23,0.784,-0.043,0.77
+nombre de points / cibles,26,0.824,-0.003,0.8
+étendue horizontale,29,0.811,-0.017,0.796

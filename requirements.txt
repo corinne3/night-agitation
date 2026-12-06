@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+requests
+sounddevice
+opencv-python
+matplotlib
+openpyxl
+pyttsx3
+# optionnels
+vosk
+mediapipe
+streamlit        # interface.py
+joblib
+# torch : pip install torch --index-url https://download.pytorch.org/whl/cpu   (pointnet_posture.py)
