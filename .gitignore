@@ -17,3 +17,15 @@ data/*_TOBIE_SEMI_REEL/
 *.mp4
 # computed on the hackathon patient file (not mine to publish)
 resultats_hendrich.csv
+
+# copies locales, doublons, sessions d'essai
+* - Copie*
+data/*.zip
+data/tobie_20261206/Acc*/
+data/session_20261204_005705/
+data/session_20261204_011404/
+data/session_20261205_140833/
+data/session_20261205_140933/
+data/session_20261205_141005/
+data/session_20261205_141751/
+data/session_20261205_142312/

@@ -1,6 +1,0 @@
-numpy
-pandas
-requests
-sounddevice
-opencv-python
-matplotlib
